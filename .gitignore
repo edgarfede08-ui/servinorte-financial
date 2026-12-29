@@ -1,0 +1,37 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.archify/
+.respaldos/
+node_modules/
+
+# Private records, evidence, generated results, and logs
+data/
+Biblioteca/
+output/
+logs/
+validacion/
+importaciones/
+Resultados_PLQY/
+Notebooks_Wolfram/
+*.sqlite*
+*.db
+*.log
+*.zip
+*.nb
+
+# Credentials and machine configuration
+.env
+.env.*
+!.env.example
+*token*.json
+client_secret*.json
+credentials*.json
+*.pem
+*.key
+integrations/
+*.desktop
+.~lock.*#
