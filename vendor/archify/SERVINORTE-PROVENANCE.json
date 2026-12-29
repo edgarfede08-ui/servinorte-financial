@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/tt-a1i/archify",
+  "revision": "81c6be8d87090670c45d08a8f97f9d29c5af0bec",
+  "version": "3.2.0",
+  "integration_date": "25-10-2026",
+  "upstream_files_modified": [
+    "archify/renderers/timeline/render-timeline.mjs"
+  ]
+}
